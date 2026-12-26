@@ -13,8 +13,8 @@
     "gen-operator": "node scripts/gen-operator-wallet.js"
   },
   "dependencies": {
-    "ethers": "^6.13.0",
-    "mqtt": "^5.16.1"
+    "ethers": "^6.18.0",
+    "mqtt": "^5.18.1"
   },
   "engines": {
     "node": ">=20"
